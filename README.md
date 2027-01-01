@@ -36,6 +36,18 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Deploying
+
+To build and publish the site to GitHub Pages, run:
+
+```bash
+npm run deploy
+```
+
+This runs the configured `ng deploy` command with the correct build directory and base path for the custom domain. Use this script instead of running `ng deploy` directly. The custom domain is configured in `public/CNAME`; leave that file in place.
+
+Deploying publishes the built site. Commit and push your source changes to your usual branch separately if you want to save them in the repository.
+
 ## Running unit tests
 
 To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
